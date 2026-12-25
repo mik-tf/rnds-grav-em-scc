@@ -1,0 +1,89 @@
+1. decimals beside hex values in the logs
+  mode.O2.log: 144 decimals, inward 0
+  strip.O2.log: 204 decimals, inward 0
+  ok  mode.O2.log: 12 runs PASS, 0 other
+  ok  strip.O2.log: 60 runs PASS, 0 other or unproved
+2. paper.md, Theorem 1.2, abstract and Table 3 (mode)
+  ok  Theorem 1.2 box B lower: printed >= 0.0751, exact 0.075152867418148708300584814878675
+  ok  Theorem 1.2 box B upper: printed <= 0.0795, exact 0.079497720626187040604548883493408
+  ok  Theorem 1.2 box C lower: printed >= 0.0770, exact 0.077005032003525500372553835859435
+  ok  Theorem 1.2 box C upper: printed <= 0.0772, exact 0.077108358573802368574057197747607
+  ok  abstract and section 4, beta < 0.08: printed <= 0.08, exact 0.079497720626187040604548883493408
+  ok  Table 3 beta of the mode box B: printed >= 0.0751528, exact 0.075152867418148708300584814878675
+  ok  Table 3 beta of the mode box B: printed <= 0.0794978, exact 0.079497720626187040604548883493408
+  ok  Table 3 beta of the mode box C: printed >= 0.0770050, exact 0.077005032003525500372553835859435
+  ok  Table 3 beta of the mode box C: printed <= 0.0771084, exact 0.077108358573802368574057197747607
+  ok  Table 3 a/kappa_+ box B: printed >= 0.8514, exact 0.85148895260472634571868866260047
+  ok  Table 3 a/kappa_+ box B: printed <= 0.8980, exact 0.89795901085763984994514430582058
+  ok  Table 3 a/kappa_+ box C: printed >= 0.8711, exact 0.87114870326479965090271662120358
+  ok  Table 3 a/kappa_+ box C: printed <= 0.8723, exact 0.87229422424102054378636239562184
+  ok  Table 3 a/kappa_c box B: printed >= 3.4005, exact 3.4005443560164279048763091850560
+  ok  Table 3 a/kappa_c box B: printed <= 3.5826, exact 3.5825475848821013435951954306802
+  ok  Table 3 a/kappa_c box C: printed >= 3.4772, exact 3.4772651899618822746163004921982
+  ok  Table 3 a/kappa_c box C: printed <= 3.4819, exact 3.4818035494905346105554144742200
+  ok  Table 3 |W0| at both bracket ends box B: printed >= 425.4, exact 425.45910980668418233108241111040
+  ok  Table 3 |W0| at both bracket ends box C: printed >= 1160.7, exact 1160.7739187938750546891242265701
+  ok  Table 3 |W_CH| over the bracket box B: printed >= 12.20, exact 12.206321160919944901479539112188
+  ok  Table 3 |W_CH| over the bracket box C: printed >= 12.22, exact 12.223480095977333093060224200599
+  ok  Table 3 contraction constant eta box B: printed <= 0.4317, exact 0.43160207084916024644627441375633
+  ok  Table 3 contraction constant eta box C: printed <= 0.1579, exact 0.15780298975414713824605428271752
+3. paper.md, Table 2 (strip margins, least over the four tiles)
+  ok  Table 2 row C1 present with both numbers
+  ok  Table 2 C1 q_1: printed >= 0.01753, exact 0.017538860734446062861202619842516
+  ok  Table 2 C1 q_2: printed >= 0.01637, exact 0.016370347273749336070025606204581
+  ok  Table 2 row C2 present with both numbers
+  ok  Table 2 C2 q_1: printed >= 0.002839, exact 0.0028399607079413469179485218774062
+  ok  Table 2 C2 q_2: printed >= 0.01509, exact 0.015090617274648387979851804630016
+  ok  Table 2 row C3L present with both numbers
+  ok  Table 2 C3L q_1: printed >= 0.001746, exact 0.0017464715799885288660675541905221
+  ok  Table 2 C3L q_2: printed >= 0.01299, exact 0.012998605866802653840963444054069
+  ok  Table 2 row C3R present with both numbers
+  ok  Table 2 C3R q_1: printed >= 0.07265, exact 0.072659531215401529369302124905516
+  ok  Table 2 C3R q_2: printed >= 0.05102, exact 0.051027001362982660204181684093783
+  ok  Table 2 row C4L present with both numbers
+  ok  Table 2 C4L q_1: printed >= 0.01505, exact 0.015057340773677430068033800125704
+  ok  Table 2 C4L q_2: printed >= 0.001833, exact 0.0018334260925249035167894362530205
+  ok  Table 2 row C4R present with both numbers
+  ok  Table 2 C4R q_1: printed >= 2.796, exact 2.7967816104492118078894691279856
+  ok  Table 2 C4R q_2: printed >= 6.783, exact 6.7835495853881226935300219338387
+  ok  Table 2 row C5 present with both numbers
+  ok  Table 2 C5 q_1: printed >= 0.007585, exact 0.0075855743291253219240388716571033
+  ok  Table 2 C5 q_2: printed >= 0.004933, exact 0.0049333322453755101832939544692636
+4. paper.md, section 2 and the lemma on the outer region (box A)
+  ok  a < 0.6921 kappa_+: printed <= 0.6921, exact 0.69206684993544564932221874187235
+  ok  kappa_c > 6.29 kappa_+: printed >= 6.29, exact 6.2914484062178388512620585970581
+  ok  q_1 >= 6.52: printed >= 6.52, exact 6.5218010256175800165578948508482
+  ok  8Q^2 <= 5.59: printed <= 5.59, exact 5.5887536183101662601302450639196
+  ok  M <= 0.8032: printed <= 0.8032, exact 0.80314928482260050657259853323922
+  ok  Q^2 >= 0.6973: printed >= 0.6973, exact 0.69736053567914346729139651870355
+  ok  Q^2 <= 0.6986: printed <= 0.6986, exact 0.69859420228877078251628063298995
+  derived by hand from the printed M <= 0.8032 and Q^2 in [0.6973,0.6986]:
+  ok  q_1(2) < 6.54: printed <= 6.54, exact 6.5307372411022664218269286192605
+  ok  q_1(3) < 8.22: printed <= 8.22, exact 8.2190898364658492618613288219568
+  ok  q_1(4) < 9.90: printed <= 9.90, exact 9.8999519383270636811493589227178
+  ok  B(1) from the printed q_1 and Q^2 bounds: printed >= 2.24, exact 2.2492
+  ok  B(1) from the logged M and Q^2 bounds: printed >= 2.24, exact 2.2589572585656096296089317213461
+5. paper.md, excluded frequencies and rectangles (params.log)
+  ok  k/(2|q|) on box A: printed >= 137, exact 137.89154
+  ok  k/(2|q|) on box B, q_1: printed >= 0.64, exact 0.646587685
+  ok  k/(2|q|) on box C, q_2: printed >= 3.2, exact 3.20970286
+  ok  k/(2|q|) on boxes B and C (section 4): printed >= 0.64, exact 0.646587685
+  ok  rectangle A $[1.0410750,1.0410758]\times[0.1796745,0.1796763]$: in paper.md, equal to rectangles.json, logged PASS
+  ok  rectangle A: preimages of 100 boundary points lie in the box (60 digits, a check)
+  ok  params.log box A: 24 values at the four corners lie in the printed ranges
+  ok  rectangle B $[0.84575,0.84598]\times[0.011932,0.011937]$: in paper.md, equal to rectangles.json, logged PASS
+  ok  rectangle B: preimages of 100 boundary points lie in the box (60 digits, a check)
+  ok  params.log box B: 24 values at the four corners lie in the printed ranges
+  ok  rectangle C $[0.8458646,0.8458666]\times[0.01193447,0.01193452]$: in paper.md, equal to rectangles.json, logged PASS
+  ok  rectangle C: preimages of 100 boundary points lie in the box (60 digits, a check)
+  ok  params.log box C: 24 values at the four corners lie in the printed ranges
+6. comparison with the earlier logs
+  ok  mode.O2.log: 144 hex values and labels identical
+  earlier mode.O2.log: inward decimals 69 of 144
+  ok  strip.O2.log: 204 hex values and labels identical
+  earlier strip.O2.log: inward decimals 103 of 204
+  earlier params.log: 21 of 56 decimals lie strictly inside the outward ones
+approximate values, not bounds: (1.0411,0.1797), (0.8459,0.01193), least damped 2.459, example 0.07705618, figure captions 2.5 and 0.077; intro/intro.md states no certified decimal
+comparisons: log=348, paper=51, derived=5, consistency=17, total=421
+inward or missing: 0
+RESULT PASS

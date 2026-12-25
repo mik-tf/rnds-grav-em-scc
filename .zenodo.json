@@ -1,0 +1,31 @@
+{
+  "title": "Coupled gravito-electromagnetic quasinormal modes and linearized strong cosmic censorship on Reissner-Nordström-de Sitter black holes",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/rnds-grav-em-scc",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Linear perturbations of the Einstein-Maxwell equations with a positive cosmological constant about a Reissner-Nordström-de Sitter black hole reduce for each angular mode l &gt;= 2 to four scalar master equations, two coupled gravito-electromagnetic fields in each parity. We prove rigorous results on both sides of the Christodoulou threshold beta = 1/2 on explicit open boxes of parameters (Q/M, Lambda M^2). On a near-extremal box around (1.0411, 0.1797), no coupled mode of either parity for any l &gt;= 2 lies in Im(omega) &gt;= -(3/5) kappa_-, so every smooth solution of the master equations with finitely many angular modes lies in H^{11/10}_loc up to the Cauchy horizon. On open boxes around (0.8459, 0.01193), there is a purely damped l = 2 mode with beta &lt; 0.08 and nonzero Cauchy-horizon transfer |W_CH| &gt;= 12.20, so generic smooth data outside a meagre, Haar null set fail to lie in H^1_loc there. An explicit Darboux transformation proved directly from the potentials links both parities, and the finite remaining inequalities are certified by deterministic zero-libm IEEE-754 binary64 outward-rounded C99 interval programs (-O0 and -O2 byte-identical), exact SymPy proofs, and 60-digit Krawczyk parameter certification.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Reissner-Nordström-de Sitter",
+    "strong cosmic censorship",
+    "quasinormal modes",
+    "gravito-electromagnetic perturbations",
+    "Darboux transformation",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

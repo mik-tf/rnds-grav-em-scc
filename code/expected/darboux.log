@@ -1,0 +1,5 @@
+identity (1), odd potential: PASS
+identity (2a), charged RNdS even potential (Q != 0, Lambda != 0): PASS
+other root fails, as it must: PASS
+identity (2b), neutral limit of the even potential is Zerilli-de Sitter: PASS
+l = 1: odd potential and scalar l = 0 potential are partners, W = f/r: PASS

@@ -1,0 +1,180 @@
+BOX a=[0.29975,0.2998] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.33d37e3c2f66dp-4 (outward 0.0751528)
+  beta of the mode <= 0x1.447861b404a02p-4 (outward 0.0792164)
+  |W0| at both bracket ends >= 0x1.ac379577a0ab3p+8 (outward 428.217)
+  |W_CH| over the bracket >= 0x1.869a2ed5d3f72p+3 (outward 12.2063)
+  a/kappa_+ >= 0x1.b3f65c28af687p-1 (outward 0.851488)
+  a/kappa_+ <= 0x1.cb81ca81424a7p-1 (outward 0.897475)
+  a/kappa_c >= 0x1.b3450996d80e6p+1 (outward 3.40054)
+  a/kappa_c <= 0x1.ca90eb54b7593p+1 (outward 3.58255)
+  kappa_- >= 0x1.e99b35c0a1c65p+1 (outward 3.82504)
+  kappa_- <= 0x1.e9d65b5820468p+1 (outward 3.82686)
+  contraction constant eta <= 0x1.b62087478ad89p-2 (outward 0.427859)
+  series remainder <= 0x1.28d5228e8e4e6p-1 (outward 0.579752)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.2998,0.29985] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.33f436786bbacp-4 (outward 0.0751840)
+  beta of the mode <= 0x1.44992001e3dd9p-4 (outward 0.0792476)
+  |W0| at both bracket ends >= 0x1.abea5e3c7f4c5p+8 (outward 427.915)
+  |W_CH| over the bracket >= 0x1.8723c17fe6af8p+3 (outward 12.2231)
+  a/kappa_+ >= 0x1.b3ff6334aafb4p-1 (outward 0.851557)
+  a/kappa_+ <= 0x1.cb88d6d2d8e8p-1 (outward 0.897529)
+  a/kappa_c >= 0x1.b346e58f7c687p+1 (outward 3.40060)
+  a/kappa_c <= 0x1.ca906a659a4fbp+1 (outward 3.58254)
+  kappa_- >= 0x1.e9683ea19d80dp+1 (outward 3.82349)
+  kappa_- <= 0x1.e9a35c804c218p+1 (outward 3.82530)
+  contraction constant eta <= 0x1.b68ccaeff6142p-2 (outward 0.428272)
+  series remainder <= 0x1.2995481ee03f7p-1 (outward 0.581218)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.29985,0.2999] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.3414f10c7539cp-4 (outward 0.0752152)
+  beta of the mode <= 0x1.44b9e0a7f80a9p-4 (outward 0.0792789)
+  |W0| at both bracket ends >= 0x1.ab9d03084c9c3p+8 (outward 427.613)
+  |W_CH| over the bracket >= 0x1.87acafdb1e4abp+3 (outward 12.2398)
+  a/kappa_+ >= 0x1.b4086a6b8f8c5p-1 (outward 0.851626)
+  a/kappa_+ <= 0x1.cb8fe39080ff6p-1 (outward 0.897583)
+  a/kappa_c >= 0x1.b348c1601d7bep+1 (outward 3.40065)
+  a/kappa_c <= 0x1.ca8fe99fc567ep+1 (outward 3.58252)
+  kappa_- >= 0x1.e9354e6e3c73bp+1 (outward 3.82193)
+  kappa_- <= 0x1.e97064956d69cp+1 (outward 3.82375)
+  contraction constant eta <= 0x1.b6f93fff7adcep-2 (outward 0.428686)
+  series remainder <= 0x1.2a562973774d9p-1 (outward 0.582689)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.2999,0.29995] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.3435adf86d12dp-4 (outward 0.0752465)
+  beta of the mode <= 0x1.44daa3a66210dp-4 (outward 0.0793101)
+  |W0| at both bracket ends >= 0x1.ab4f83aaa4e64p+8 (outward 427.310)
+  |W_CH| over the bracket >= 0x1.8834fb0376e7dp+3 (outward 12.2564)
+  a/kappa_+ >= 0x1.b41171cd672a6p-1 (outward 0.851695)
+  a/kappa_+ <= 0x1.cb96f0ba3919p-1 (outward 0.897636)
+  a/kappa_c >= 0x1.b34a9d08c2c04p+1 (outward 3.40071)
+  a/kappa_c <= 0x1.ca8f690331afcp+1 (outward 3.58251)
+  kappa_- >= 0x1.e902652547a9cp+1 (outward 3.82038)
+  kappa_- <= 0x1.e93d73964ce25p+1 (outward 3.82219)
+  contraction constant eta <= 0x1.b765e69461a16p-2 (outward 0.429100)
+  series remainder <= 0x1.2b17c7821d167p-1 (outward 0.584166)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.29995,0.3] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.34566d3c73e9ep-4 (outward 0.0752777)
+  beta of the mode <= 0x1.44fb68fd4341ep-4 (outward 0.0793414)
+  |W0| at both bracket ends >= 0x1.ab01953550631p+8 (outward 427.006)
+  |W_CH| over the bracket >= 0x1.88bca40af9d04p+3 (outward 12.2730)
+  a/kappa_+ >= 0x1.b41a795a3b1b7p-1 (outward 0.851764)
+  a/kappa_+ <= 0x1.cb9dfe50004f8p-1 (outward 0.897690)
+  a/kappa_c >= 0x1.b34c788972e3ap+1 (outward 3.40077)
+  a/kappa_c <= 0x1.ca8ee88fd830ep+1 (outward 3.58249)
+  kappa_- >= 0x1.e8cf82c58870dp+1 (outward 3.81883)
+  kappa_- <= 0x1.e90a8981b3912p+1 (outward 3.82064)
+  contraction constant eta <= 0x1.b7d2becd0ad83p-2 (outward 0.429515)
+  series remainder <= 0x1.2bda23422f6a3p-1 (outward 0.585649)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.3,0.30005] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.34772ed8aaeep-4 (outward 0.0753089)
+  beta of the mode <= 0x1.451c30acbc1f1p-4 (outward 0.0793726)
+  |W0| at both bracket ends >= 0x1.aab2ac7b869e8p+8 (outward 426.697)
+  |W_CH| over the bracket >= 0x1.8943ac0848603p+3 (outward 12.2895)
+  a/kappa_+ >= 0x1.b42381121565bp-1 (outward 0.851833)
+  a/kappa_+ <= 0x1.cba50c51d4933p-1 (outward 0.897744)
+  a/kappa_c >= 0x1.b34e53e23553ep+1 (outward 3.40082)
+  a/kappa_c <= 0x1.ca8e6845b1c43p+1 (outward 3.58248)
+  kappa_- >= 0x1.e89ca74dc85acp+1 (outward 3.81728)
+  kappa_- <= 0x1.e8d7a6566abf5p+1 (outward 3.81909)
+  contraction constant eta <= 0x1.b83fc8c7d62c7p-2 (outward 0.429931)
+  series remainder <= 0x1.2c9d3dac8028ap-1 (outward 0.587138)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.30005,0.3001] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.3497f2cd32c3p-4 (outward 0.0753402)
+  beta of the mode <= 0x1.453cfab4ee1dp-4 (outward 0.0794039)
+  |W0| at both bracket ends >= 0x1.aa639d6d0a8dap+8 (outward 426.389)
+  |W_CH| over the bracket >= 0x1.89ca1432f74cdp+3 (outward 12.3059)
+  a/kappa_+ >= 0x1.b42c88f4ff468p-1 (outward 0.851902)
+  a/kappa_+ <= 0x1.cbac1abfb52c7p-1 (outward 0.897798)
+  a/kappa_c >= 0x1.b3502f1310b55p+1 (outward 3.40088)
+  a/kappa_c <= 0x1.ca8de824b70dfp+1 (outward 3.58246)
+  kappa_- >= 0x1.e869d2bcd13c2p+1 (outward 3.81572)
+  kappa_- <= 0x1.e8a4ca133bfa3p+1 (outward 3.81753)
+  contraction constant eta <= 0x1.b8ad04a35b583p-2 (outward 0.430348)
+  series remainder <= 0x1.2d6117bbb7846p-1 (outward 0.588632)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.3001,0.30015] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.34b8b91a2cbacp-4 (outward 0.0753714)
+  beta of the mode <= 0x1.455dc715f9bcdp-4 (outward 0.0794352)
+  |W0| at both bracket ends >= 0x1.aa1467d55c707p+8 (outward 426.079)
+  |W_CH| over the bracket >= 0x1.8a4fdd8f95e9dp+3 (outward 12.3222)
+  a/kappa_+ >= 0x1.b435910302ed4p-1 (outward 0.851971)
+  a/kappa_+ <= 0x1.cbb32999a0086p-1 (outward 0.897852)
+  a/kappa_c >= 0x1.b3520a1c0c9d1p+1 (outward 3.40094)
+  a/kappa_c <= 0x1.ca8d682ce175cp+1 (outward 3.58245)
+  kappa_- >= 0x1.e83705116d2d3p+1 (outward 3.81417)
+  kappa_- <= 0x1.e871f4b6f1119p+1 (outward 3.81598)
+  contraction constant eta <= 0x1.b91a727e31146p-2 (outward 0.430765)
+  series remainder <= 0x1.2e25b26bf67p-1 (outward 0.590132)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.30015,0.3002] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.34d981bfb99c3p-4 (outward 0.0754027)
+  beta of the mode <= 0x1.457e95d000504p-4 (outward 0.0794665)
+  |W0| at both bracket ends >= 0x1.a9c50b8021949p+8 (outward 425.769)
+  |W_CH| over the bracket >= 0x1.8ad50930618d2p+3 (outward 12.3385)
+  a/kappa_+ >= 0x1.b43e993c29bf7p-1 (outward 0.852040)
+  a/kappa_+ <= 0x1.cbba38df9438dp-1 (outward 0.897906)
+  a/kappa_c >= 0x1.b353e4fd2fd69p+1 (outward 3.40099)
+  a/kappa_c <= 0x1.ca8ce85e296bfp+1 (outward 3.58243)
+  kappa_- >= 0x1.e8043e4a6688fp+1 (outward 3.81262)
+  kappa_- <= 0x1.e83f26405418dp+1 (outward 3.81443)
+  contraction constant eta <= 0x1.b988127708319p-2 (outward 0.431184)
+  series remainder <= 0x1.2eeb0ebb02be2p-1 (outward 0.591638)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.3002,0.30025] c=[9.4975,9.5025] beta search=[0.070,0.0785] l=2 sign=+1 tiles=5x50 beta pieces=40
+  beta of the mode >= 0x1.34fa4cbdfa731p-4 (outward 0.0754340)
+  beta of the mode <= 0x1.459f66e322e3cp-4 (outward 0.0794978)
+  |W0| at both bracket ends >= 0x1.a975883864fb4p+8 (outward 425.459)
+  |W_CH| over the bracket >= 0x1.8b59983f9215dp+3 (outward 12.3546)
+  a/kappa_+ >= 0x1.b447a1a07d804p-1 (outward 0.852109)
+  a/kappa_+ <= 0x1.cbc14891906bcp-1 (outward 0.897960)
+  a/kappa_c >= 0x1.b355bfb68189ep+1 (outward 3.40105)
+  a/kappa_c <= 0x1.ca8c68b888545p+1 (outward 3.58241)
+  kappa_- >= 0x1.e7d17e6687edcp+1 (outward 3.81108)
+  kappa_- <= 0x1.e80c5eae2f66bp+1 (outward 3.81288)
+  contraction constant eta <= 0x1.b9f5e4acbb692p-2 (outward 0.431603)
+  series remainder <= 0x1.2fb12da870e31p-1 (outward 0.593149)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=+1 PASS
+BOX a=[0.2999975,0.3] c=[9.499975,9.500025] beta search=[0.070,0.0785] l=2 sign=-1 tiles=10x20 beta pieces=8
+  beta of the mode >= 0x1.3b69a0e1523a9p-4 (outward 0.0770050)
+  beta of the mode <= 0x1.3bd457c21e227p-4 (outward 0.0771069)
+  |W0| at both bracket ends >= 0x1.223187e2b15dp+10 (outward 1160.77)
+  |W_CH| over the bracket >= 0x1.8726bfbaf0f26p+3 (outward 12.2234)
+  a/kappa_+ >= 0x1.be0733ecf3435p-1 (outward 0.871148)
+  a/kappa_+ <= 0x1.be9cf372a4b44p-1 (outward 0.872292)
+  a/kappa_c >= 0x1.bd17069733e7dp+1 (outward 3.47726)
+  a/kappa_c <= 0x1.bdabb5536ce6ep+1 (outward 3.48181)
+  kappa_- >= 0x1.e8d37f149acbcp+1 (outward 3.81895)
+  kappa_- <= 0x1.e8d635c17c50fp+1 (outward 3.81904)
+  contraction constant eta <= 0x1.432e36c1a403ap-3 (outward 0.157803)
+  series remainder <= 0x1.dfdff35c898e8p-6 (outward 0.0292893)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=-1 PASS
+BOX a=[0.3,0.3000025] c=[9.499975,9.500025] beta search=[0.070,0.0785] l=2 sign=-1 tiles=10x20 beta pieces=8
+  beta of the mode >= 0x1.3b6b4282825f7p-4 (outward 0.0770065)
+  beta of the mode <= 0x1.3bd5f96529defp-4 (outward 0.0771084)
+  |W0| at both bracket ends >= 0x1.2232be8078076p+10 (outward 1160.79)
+  |W_CH| over the bracket >= 0x1.87b1e27daa81ap+3 (outward 12.2404)
+  a/kappa_+ >= 0x1.be079a5776692p-1 (outward 0.871151)
+  a/kappa_+ <= 0x1.be9d593b35b2p-1 (outward 0.872295)
+  a/kappa_c >= 0x1.bd170f2100896p+1 (outward 3.47726)
+  a/kappa_c <= 0x1.bdabbd1c144bdp+1 (outward 3.48181)
+  kappa_- >= 0x1.e8d0f3ec757f8p+1 (outward 3.81887)
+  kappa_- <= 0x1.e8d3aa94b31ep+1 (outward 3.81896)
+  contraction constant eta <= 0x1.43251170785b6p-3 (outward 0.157786)
+  series remainder <= 0x1.dfeb1132267c7p-6 (outward 0.0292919)
+  sign of W0 at the lower end +1, sign of W_CH +1
+RESULT mode sign=-1 PASS

@@ -1,0 +1,168 @@
+Boundary-hypothesis scan: 34 digits, failures repeated at 64 digits with the same tolerance
+
+statement      checks  counterexamples    sharp  not as told
+thm.gap           268                0        2            0
+thm.mode          248                0        6            0
+cor.reg           125                0        6            0
+cor.blow           43                0        7            0
+lem.darboux       410                0       60            0
+thm.iso           592                0       16            0
+lem.out           256                0       16            0
+lem.strip         698                0        6            0
+lem.mode           80                0       24            0
+total            2720                0      143            0
+
+results changed or repeated at the higher precision: 4
+
+groups (count, failures, one example)
+thm.gap     CHECK  100  0  box A boundary maps outside the (Q/M, Lambda M^2) rectangle
+              e.g. a=0.9499 c=1.999 x=1.0410922 y=0.17972606
+thm.gap     CHECK   16  0  3/5 kappa_- against kappa_+, kappa_c
+              e.g. a=0.9499 c=1.999
+thm.gap     CHECK  128  0  edge Im omega = -(3/5) kappa_-
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False sig=0 W=1.0
+thm.gap     CHECK   16  0  nearest oscillating mode
+              e.g. a=0.9499 c=1.999 l=2 i=1 beta=2.5613239 sigma=0.19555925 Weven=1.1290637e-29
+thm.gap     CHECK    8  0  zero count in the strip, box edge
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False sig=0.38539434 zeros=1.3480948e-22 evals=265
+thm.gap     SHARP    1  0  outside box A (centre of box B, l=2): a mode with beta<3/5
+              e.g. beta=0.077325146
+thm.gap     SHARP    1  0  l=1 on box A: omega=0 lies in the strip and is a mode
+              e.g. W=1.4395337e-29
+thm.mode    CHECK  100  0  box B boundary maps outside the (Q/M, Lambda M^2) rectangle
+              e.g. a=0.29975 c=9.4975 x=0.8456778 y=0.011935951
+thm.mode    CHECK  100  0  box C boundary maps outside the (Q/M, Lambda M^2) rectangle
+              e.g. a=0.2999975 c=9.499975 x=0.84586373 y=0.011934508
+thm.mode    CHECK    8  0  common odd/even mode in the claimed interval, box B
+              e.g. a=0.29975 c=9.4975 odd=0.077188664 even=0.077188664
+thm.mode    CHECK   32  0  singular branch coefficient nonzero
+              e.g. a=0.29975 c=9.4975 even=False smooth=10.721128 singular=-13.941777
+thm.mode    CHECK    8  0  common odd/even mode in the claimed interval, box C
+              e.g. a=0.2999975 c=9.499975 odd=0.077055334 even=0.077055334
+thm.mode    SHARP    1  0  box B enlarged 2 times: beta leaves the claimed interval at a corner
+              e.g. betamin=0.15642079 betamax=0.15785811
+thm.mode    SHARP    1  0  box B enlarged 10 times: beta leaves the claimed interval at a corner
+              e.g. betamin=0.15357653 betamax=0.15438107
+thm.mode    SHARP    1  0  box C enlarged 2 times: beta leaves the claimed interval at a corner
+              e.g. betamin=0.044289432 betamax=0.044293333
+thm.mode    SHARP    1  0  box C enlarged 10 times: beta leaves the claimed interval at a corner
+              e.g. betamin=0.044281631 betamax=0.044301137
+thm.mode    SHARP    2  0  l=2 replaced by l=3,4: no sign change in the claimed interval
+              e.g. l=3
+cor.reg     CHECK   72  0  (5.2) smooth across the horizons
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False hz=- second_difference=1.0977378e-13
+cor.reg     CHECK   24  0  (5.2) is the master equation
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False
+cor.reg     CHECK   24  0  no stationary mode
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False W=1.0
+cor.reg     CHECK    5  0  rho^beta in H^{11/10} for beta just above 3/5
+              e.g. beta=0.7 ratio=1.0000061
+cor.reg     SHARP    5  0  beta just below 3/5: rho^beta is not in H^{11/10}
+              e.g. beta=0.5 ratio=162755.79
+cor.reg     SHARP    1  0  beta=3/5 exactly: logarithmic divergence, so the strict gap is needed
+              e.g. ratio=2.0
+cor.blow    CHECK    6  0  rho^beta not in H^1 for beta<1/2, up to the edge
+              e.g. beta=0.0751 ratio=162755.79
+cor.blow    CHECK    5  0  some Y_2m(p) is nonzero for every p
+              e.g. theta=0 m=0.63078313
+cor.blow    CHECK   32  0  energy of the mode diverges at rate 2beta-1
+              e.g. a=0.29975 c=9.4975 even=False rate=-0.84562267
+cor.blow    SHARP    6  0  beta>1/2: the energy integral converges
+              e.g. beta=0.9249 ratio=1.0000061
+cor.blow    SHARP    1  0  beta=1/2 exactly: still divergent (logarithm), so beta<=1/2 would do
+              e.g. ratio=2.0
+lem.darboux CHECK   80  0  l=1 (Remark 2.3)
+              e.g. a=0.95 c=2 l=1 i=1 r=0.95 err=1.4799494e-33
+lem.darboux CHECK   60  0  near r_-
+              e.g. a=0.95 c=2 l=2 i=1 r=0.95 err=2.7650823e-36
+lem.darboux CHECK   60  0  near r_+
+              e.g. a=0.95 c=2 l=2 i=1 r=1.0 err=3.3351805e-36
+lem.darboux CHECK   60  0  near r_c
+              e.g. a=0.95 c=2 l=2 i=1 r=2.0 err=6.9492292e-36
+lem.darboux CHECK   60  0  middle
+              e.g. a=0.95 c=2 l=2 i=1 r=1.5 err=3.9817666e-36
+lem.darboux CHECK   90  0  mu^2r+q near 0
+              e.g. a=0.95 c=2 l=2 i=2 r=0.42784664 err=2.1666399e-35
+lem.darboux SHARP   40  0  q off the root of (2.1): odd identity fails
+              e.g. a=0.95 c=2 l=2 dq=1e-2 defect=0.00039493985
+lem.darboux SHARP   20  0  different roots q in the two potentials: W^2-W_x identity fails
+              e.g. a=0.95 c=2 l=2 defect=0.075599927
+thm.iso     CHECK   79  0  omega generic
+              e.g. a=0.95 c=2 l=2 i=1 to=c s=0.0049042257 err1=1.3962309e-37 err2=1.4036985e-37 digits=44
+thm.iso     CHECK  192  0  inverse maps
+              e.g. a=0.95 c=2 l=2 i=1 r=1.000001 err=0.0
+thm.iso     CHECK   40  0  omega near +ik/(2q)
+              e.g. a=0.3 c=9.5 l=2 i=1 to=c s=2.4828421 err1=2.4171122e-38 err2=9.6384439e-45 digits=50
+thm.iso     CHECK   32  0  omega near -ik/(2q)
+              e.g. a=0.3 c=9.5 l=2 i=1 to=c s=-2.4828421 err1=1.0002182e-42 err2=5.4311634e-34 digits=48
+thm.iso     CHECK    9  0  mu^2r+q near 0 at r_-
+              e.g. a=0.15147384 c=5 d=1e-1 err1=3.6548843e-34 err2=2.0736231e-32
+thm.iso     CHECK  144  0  mu^2r+q nonzero on the boxes
+              e.g. box=A a=0.9499 c=1.999 l=2 gap=0.52215303
+thm.iso     CHECK   96  0  k/(2|q|) lower bounds on the boxes
+              e.g. box=A a=0.9499 c=1.999 l=2 i=1 val=138.5101
+thm.iso     SHARP    4  0  omega^2 = -k^2/4q^2 exactly: a nonzero branch coefficient is mapped to 0
+              e.g. a=0.3 c=9.5 l=2 i=1 odd=-1.3695266e-5 even=2.5502868e-39 digits=46
+thm.iso     SHARP    6  0  mu^2r+q=0 between r_- and r_+: V_even has a double pole 2f^2/(r-r_0)^2 there
+              e.g. a=0.13632646 c=5 pole=0.13662686 coeff=2.0
+thm.iso     SHARP    6  0  same, but the map between r_+ and r_c still holds
+              e.g. a=0.13632646 c=5 err=1.110051e-35
+lem.out     CHECK   32  0  constants of the proof
+              e.g. a=0.9499 c=1.999 M=0.80236052 Q2=0.69777838 q1=6.525151
+lem.out     CHECK   80  0  V>0 up to the horizons
+              e.g. a=0.9499 c=1.999 l=2 i=1 minVf=0.85942649
+lem.out     CHECK   24  0  omega=0
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False s=0.0 W=1.0
+lem.out     CHECK   48  0  omega near 0
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False s=1.3277284e-10 W=1.0
+lem.out     CHECK   48  0  omega real
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False s=(0.0 + 0.011524779j) W=1.0
+lem.out     CHECK   24  0  omega=+ik/(2|q|)
+              e.g. a=0.9499 c=1.999 l=2 i=1 even=False s=1.8390379 W=1.0
+lem.out     SHARP    4  0  l=1: axial potential is negative next to r_+
+              e.g. a=0.9499 c=1.999 B=-0.023049557
+lem.out     SHARP    4  0  l=1: polar potential is negative next to r_c
+              e.g. a=0.9499 c=1.999
+lem.out     SHARP    8  0  l=1: omega=0 is a mode (u=1/r axial, u=r polar)
+              e.g. a=0.9499 c=1.999 even=False W=1.2118306e-29
+lem.strip   CHECK   96  0  (3.3)
+              e.g. a=0.9499 c=1.999 l=2 i=1 err=0.0
+lem.strip   CHECK   96  0  photon-sphere factorisation
+              e.g. a=0.9499 c=1.999 l=2 i=1 err=4.1189322e-35
+lem.strip   CHECK   96  0  (3.6)
+              e.g. a=0.9499 c=1.999 l=2 i=1 err=5.8774718e-39
+lem.strip   CHECK   96  0  (3.5)
+              e.g. a=0.9499 c=1.999 l=2 i=1 err=0.0
+lem.strip   CHECK   32  0  U has one maximum
+              e.g. a=0.9499 c=1.999 turns=1
+lem.strip   CHECK  200  0  (3.7) away from 0 on the edge of C5
+              e.g. a=0.9499 c=1.999 l=2 i=1 sig=0 al=0 val=20.082548
+lem.strip   CHECK    3  0  (3.1)
+              e.g. slope=0.0 lhs=0.25663033 rhs=0.25663033
+lem.strip   CHECK    6  0  (3.2) at the edge of the discriminant
+              e.g. A=1e-6 d=1e-8 val=0.0025
+lem.strip   CHECK   72  0  (3.4)
+              e.g. g0=0 N1=-1 N2=-3 d0=1e-6 slack=0.0
+lem.strip   CHECK    1  0  cuts in y overlap
+              e.g. 
+lem.strip   SHARP    6  0  (3.2) violated: the form takes a negative value
+              e.g. A=1e-6 d=-1e-8 val=-0.0025
+lem.mode    CHECK    8  0  sign change across the bracket of Table 3, box B
+              e.g. a=0.29975 c=9.4975 beta=0.077188664
+lem.mode    CHECK   16  0  A/kappa_+, A/kappa_c in Table 3, no integer
+              e.g. a=0.29975 c=9.4975 Ap=0.87468237 Ac=3.4917052
+lem.mode    CHECK   48  0  W_CH nonzero across the bracket
+              e.g. a=0.29975 c=9.4975 beta=0.0751528 W=0.92650155
+lem.mode    CHECK    8  0  sign change across the bracket of Table 3, box C
+              e.g. a=0.2999975 c=9.499975 beta=0.077055334
+lem.mode    SHARP   24  0  n+2e -> 0: the series (4.2) has a pole, nonresonance is needed
+              e.g. box=B hz=+ n=1 d=1e-4 residue=40.982886
+
+failures: none
+
+not scanned (no numerical content, or certified elsewhere):
+  cor.blow: meagre, Haar null, closedness of E_{1,N}; scanned instead: beta<1/2, the singular coefficient, the energy integral, Y_2m
+  cor.reg: the Hintz-Vasy theorem and the finite sum over l; scanned instead: (5.2), the exponent 11/10, no mode at omega=0
+  lem.strip: the C1 to C4 inequalities on the program's contours and tubes and the margins of Table 2; scanned instead: (3.1) to (3.7)
+  lem.mode: the tiles, |W_0|, |W_CH| and eta in the program's own normalisation; scanned instead: signs, brackets, exponents
+  thm.gap: every l and sigma; scanned: the l and the zero counts listed above

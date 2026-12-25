@@ -1,0 +1,68 @@
+Paired sabotage controls: same command line, unpatched and patched program
+ 1 mode  [0.29975 0.299752 9.4975 9.4976 0.070 0.0785 1 1 1 20 2e-3 3 0.5]
+     fault: rounding mode set to nearest after the first check
+     control rc=0 PASS; fault rc=1 FAIL at gate rounding (expected rounding)  OK
+ 2 mode  [0.29975 0.299752 9.4975 9.4976 0.070 0.0785 1 1 1 20 2e-3 3 0.5]
+     fault: bracket moved above the root
+     control rc=0 PASS; fault rc=1 FAIL at gate sign change (expected sign change)  OK
+ 3 mode  [0.29975 0.299752 9.4975 9.4976 0.070 0.0785 1 1 1 20 2e-3 3 0.5]
+     fault: lambda^2 = 6 replaced by 6.4 in the rigorous series
+     control rc=0 PASS; fault rc=1 FAIL at gate W_CH sign+sign change (expected W_CH sign+sign change)  OK
+ 4 mode  [0.29975 0.299752 9.4975 9.4976 0.070 0.0785 1 1 1 20 2e-3 3 0.5]
+     fault: rigorous part uses the other root q
+     control rc=0 PASS; fault rc=1 FAIL at gate series check (expected series check)  OK
+ 5 mode  [0.29975 0.299752 9.4975 9.4976 0.070 0.0785 1 1 1 20 2e-3 3 0.5]
+     fault: approximate inverse halved, eta < 1 lost
+     control rc=0 PASS; fault rc=1 FAIL at gate series check (expected series check)  OK
+ 6 mode  [0.29975 0.299752 9.4975 9.4976 0.070 0.0785 1 1 1 20 2e-3 3 0.5]
+     fault: summation radius beyond the radius of convergence
+     control rc=0 PASS; fault rc=1 FAIL at gate series check (expected series check)  OK
+ 7 mode  [0.29975 0.299752 9.4975 9.4976 0.070 0.0785 1 1 1 20 2e-3 3 0.5]
+     fault: beta pieces widened by half on each side
+     control rc=0 PASS; fault rc=1 FAIL at gate W_CH sign (expected W_CH sign)  OK
+ 8 mode  [0.2999975 0.29999775 9.499975 9.4999775 0.070 0.0785 -1 1 1 8 5e-5 2.5 0.53125]
+     fault: sign -1: bracket moved above the root
+     control rc=0 PASS; fault rc=1 FAIL at gate sign change (expected sign change)  OK
+ 9 mode  [0.2999975 0.29999775 9.499975 9.4999775 0.070 0.0785 -1 1 1 8 5e-5 2.5 0.53125]
+     fault: sign -1: sign of 4Q^2/r^4 flipped in the rigorous series
+     control rc=0 PASS; fault rc=1 FAIL at gate sign change (expected sign change)  OK
+10 strip [0.9499 0.95 1.999 2.0 3 5 0 1]
+     fault: rounding mode set to nearest after the first check
+     control rc=0 PASS; fault rc=1 FAIL at gate rounding (expected rounding)  OK
+11 strip [0.9499 0.95 1.999 2.0 3 5 0 1]
+     fault: strip deeper than kappa_c
+     control rc=0 PASS; fault rc=1 FAIL at gate init (expected init)  OK
+12 strip [0.9499 0.95 1.999 2.0 3 5 0 1]
+     fault: q_1 computed with the wrong sign of the square root
+     control rc=0 PASS; fault rc=1 FAIL at gate root (expected root)  OK
+13 strip [0.9499 0.95 1.999 2.0 3 5 0 1]
+     fault: frequency cut sigma = 48 replaced by 8
+     control rc=0 PASS; fault rc=1 FAIL at gate cut (expected cut)  OK
+14 strip [0.9499 0.95 1.999 2.0 3 5 1 1]
+     fault: small parameter of C1 six times larger
+     control rc=0 PASS; fault rc=1 FAIL at gate C1 (expected C1)  OK
+15 strip [0.9499 0.95 1.999 2.0 3 5 2 1]
+     fault: C2 started at sigma = 4 instead of 48
+     control rc=0 PASS; fault rc=1 FAIL at gate C2 (expected C2)  OK
+16 strip [0.9499 0.95 1.999 2.0 3 5 3 1]
+     fault: left cut 3 replaced by 0.5
+     control rc=0 PASS; fault rc=1 FAIL at gate C3L (expected C3L)  OK
+17 strip [0.9499 0.95 1.999 2.0 3 5 3 1]
+     fault: right cut replaced by 0.5
+     control rc=0 PASS; fault rc=1 FAIL at gate C3R (expected C3R)  OK
+18 strip [0.9499 0.95 1.999 2.0 3 5 4 1]
+     fault: left matching point moved in to 0.3
+     control rc=0 PASS; fault rc=1 FAIL at gate C4L (expected C4L)  OK
+19 strip [0.9499 0.95 1.999 2.0 3 5 4 1]
+     fault: right matching point moved in to 0.3
+     control rc=0 PASS; fault rc=1 FAIL at gate C4R (expected C4R)  OK
+20 strip [0.9499 0.95 1.999 2.0 3 5 52 1]
+     fault: strip four times deeper
+     control rc=0 PASS; fault rc=1 FAIL at gate C5 (expected C5)  OK
+21 strip [0.9499 0.95 1.999 2.0 3 5 52 -1]
+     fault: sign -1: strip four times deeper
+     control rc=0 PASS; fault rc=1 FAIL at gate C5 (expected C5)  OK
+22 strip [0.9499 0.95 1.999 2.0 3 5 2 -1]
+     fault: sign -1: C2 started at sigma = 4 instead of 48
+     control rc=0 PASS; fault rc=1 FAIL at gate C2 (expected C2)  OK
+paired controls: 22/22

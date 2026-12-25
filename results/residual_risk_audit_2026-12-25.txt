@@ -1,0 +1,51 @@
+Residual-risk audit, 2026-12-25
+Paper: Coupled gravito-electromagnetic quasinormal modes and linearized strong
+cosmic censorship on Reissner-Nordstrom-de Sitter black holes
+
+Three checks were added after the second referee round. All commands run from
+the paper folder.
+
+1. Outward printing of certified decimals
+   Command: python3 code/audit_bounds.py --old DIR   (DIR: the earlier logs)
+   Record:  results/outward_audit.txt
+   Before: the programs printed certified bounds as nearest decimals. Read as
+   bounds, 69 of 144 decimals in the mode log, 103 of 204 in the strip log and
+   21 of 56 in the parameter log fell on the wrong side of the certified value.
+   Now: every printed bound is rounded outward, and 421 comparisons in exact
+   rational arithmetic find 0 inward or missing.
+   The binary64 values (printed in hexadecimal) did not change: 144 of 144 and
+   204 of 204 are identical to the earlier logs. No theorem changed.
+   One step changed in the text: the proof of Lemma 3.1 now states B(1) > 2.24
+   where it stated B(1) > 2.25. The certified values give 2.258, but the bounds
+   printed in the text give only 2.249.
+
+2. Paired sabotage controls
+   Command: python3 code/sabotage.py OUTDIR 4
+   Record:  results/sabotage_controls.txt
+   22 of 22 pairs behave as expected: the unchanged program passes, and the same
+   run with one planted fault fails at the expected gate. In one case (3) two
+   gates fail.
+   Limit: the controls show that the gates respond to these 22 faults. They do
+   not show that every possible fault would be caught.
+
+3. Boundary-hypothesis scan
+   Command: python3 code/boundary_scan.py OUTFILE
+   Record:  results/boundary_scan.txt
+   2720 checks over 9 numbered statements, on and next to the edges of their
+   hypotheses: 0 counterexamples. A further 143 checks just outside the
+   hypotheses record what happens there. The number counts checks, not
+   distinct parameter points: several checks can share one point.
+   Limit: this is floating-point evidence at 34 digits, with failures repeated
+   at 64, and no part of the proof. The record lists what was not scanned.
+
+Replays of the final code, 2026-12-25, one machine
+   strip certificate, O2 and O0    60 of 60 runs pass; both logs identical to code/expected/strip.O2.log
+   mode certificate, O2 and O0     12 of 12 parts pass; both logs identical to code/expected/mode.O2.log
+   params.py, darboux_proof.py     identical to code/expected
+   check_strip_mpmath.py 3 8       identical to code/expected/check_strip.log
+   check_mpmath.py                 identical to code/expected/check_mode.log
+   audit_opcodes.sh                FMA=0 hwsqrt=0 x87=0 libm=0 for both programs at O0 and O2
+   three checks above              output identical to the records in results/
+   code/SHA256SUMS                 21 files verify
+
+RESULT: 0 inward bounds, 22/22 paired controls, 0 counterexamples in 2720 checks

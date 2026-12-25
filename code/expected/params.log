@@ -1,0 +1,48 @@
+BOX A r_- in [0.9499, 0.9501], r_c in [1.999, 2.001]
+  Q/M                          in [1.03810337, 1.04405584]
+  Lambda M^2                   in [0.178809130, 0.180546190]
+  kappa_-                      in [0.0131948533, 0.0133146886]
+  kappa_+                      in [0.0114602364, 0.0115578247]
+  kappa_c                      in [0.0723082615, 0.0729500083]
+  q_1 (l=2)                    in [6.51629511, 6.53600854]
+  mu^2 r + q > 0 on [r_-, r_c]                                               PASS
+  |omega_s|/kappa_-            in [137.891540, 139.564812]
+  omega_s is not in the certified range                                      PASS
+  q_2 (l=2)                    in [-1.72107216, -1.70135872]
+  mu^2 r + q > 0 on [r_-, r_c]                                               PASS
+  |omega_s|/kappa_-            in [523.662116, 534.540707]
+  omega_s is not in the certified range                                      PASS
+  4Q^2 < r_- q_1(l=2), so mu^2 r + q_2 > 0 for all l >= 2                    PASS
+  rectangle Q/M in [1.0410750, 1.0410758], Lambda M^2 in [0.1796745, 0.1796763] is inside PASS
+    box centre maps to 1.04107540727 0.179675422118
+BOX B r_- in [0.29975, 0.30025], r_c in [9.4975, 9.5025]
+  Q/M                          in [0.843859051, 0.847876671]
+  Lambda M^2                   in [0.0118940034, 0.0119751245]
+  kappa_-                      in [3.80667961, 3.83127910]
+  kappa_+                      in [0.337070493, 0.338091349]
+  kappa_c                      in [0.0844039921, 0.0847432456]
+  q_1 (l=2)                    in [4.83194989, 4.84406573]
+  mu^2 r + q > 0 on [r_-, r_c]                                               PASS
+  |omega_s|/kappa_-            in [0.646587685, 0.652397815]
+  omega_s is not in the certified range                                      PASS
+  4Q^2 < r_- q_1(l=2), so mu^2 r + q_2 > 0 for all l >= 2                    PASS
+  rectangle Q/M in [0.84575, 0.84598], Lambda M^2 in [0.011932, 0.011937] is inside PASS
+    box centre maps to 0.845865604262 0.0119344932428
+BOX C r_- in [0.2999975, 0.3000025], r_c in [9.499975, 9.500025]
+  Q/M                          in [0.845845516, 0.845885693]
+  Lambda M^2                   in [0.0119340876, 0.0119348989]
+  kappa_-                      in [3.81883395, 3.81907996]
+  kappa_+                      in [0.337575432, 0.337585641]
+  kappa_c                      in [0.0845717458, 0.0845751384]
+  q_1 (l=2)                    in [4.83794349, 4.83806466]
+  mu^2 r + q > 0 on [r_-, r_c]                                               PASS
+  |omega_s|/kappa_-            in [0.649457636, 0.649515738]
+  omega_s is not in the certified range                                      PASS
+  q_2 (l=2)                    in [-0.978943588, -0.978822428]
+  mu^2 r + q > 0 on [r_-, r_c]                                               PASS
+  |omega_s|/kappa_-            in [3.20970286, 3.21030695]
+  omega_s is not in the certified range                                      PASS
+  4Q^2 < r_- q_1(l=2), so mu^2 r + q_2 > 0 for all l >= 2                    PASS
+  rectangle Q/M in [0.8458646, 0.8458666], Lambda M^2 in [0.01193447, 0.01193452] is inside PASS
+    box centre maps to 0.845865604262 0.0119344932428
+ALL PASS

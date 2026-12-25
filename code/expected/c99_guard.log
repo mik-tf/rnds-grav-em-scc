@@ -1,0 +1,11 @@
+strip O2: FMA=0 hwsqrt=0 x87=0 libm=0 undefined: exit free malloc __printf_chk snprintf __snprintf_chk __stack_chk_fail strchr strcmp strlen strtod strtol 
+strip O0: FMA=0 hwsqrt=0 x87=0 libm=0 undefined: atoi exit free malloc printf snprintf __stack_chk_fail strchr strcmp strlen strtod 
+mode O2: FMA=0 hwsqrt=0 x87=0 libm=0 undefined: exit __printf_chk snprintf __snprintf_chk __stack_chk_fail strchr strcmp strlen strtod strtol 
+mode O0: FMA=0 hwsqrt=0 x87=0 libm=0 undefined: atof atoi exit printf snprintf __stack_chk_fail strchr strcmp strlen strtod 
+strip O2: PASS=60 FAIL=0 (expected 60 and 0)
+strip O0: PASS=60 FAIL=0 (expected 60 and 0)
+strip: -O0 == -O2 (sha256=21c410c10b805bd1da95dc7a57d146d188843306588f0e4fb2d720c50597d073)
+mode O2: PASS=12 FAIL=0 (expected 12 and 0)
+mode O0: PASS=12 FAIL=0 (expected 12 and 0)
+mode: -O0 == -O2 (sha256=df5124339b040681e32af64ae447d3dcd65184f2508a9ec3f7ddff4abaadd6ea)
+C99 GUARD PASS: FMA=0, -O0 == -O2
