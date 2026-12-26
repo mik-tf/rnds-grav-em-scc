@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-25. (DOI to be added)
+Version 1.0.1, 2026-12-26. (DOI: [10.5281/zenodo.25643737](https://doi.org/10.5281/zenodo.25643737))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643737.svg)](https://doi.org/10.5281/zenodo.25643737)
 
 A computer-assisted and analytic proof establishing results on both sides of the Christodoulou threshold `beta = 1/2` for coupled gravito-electromagnetic perturbations of Reissner-Nordström-de Sitter black holes on explicit open parameter boxes in `(Q/M, Lambda M^2)`.
 

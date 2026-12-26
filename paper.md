@@ -2,7 +2,7 @@
 title: "Coupled gravito-electromagnetic quasinormal modes and linearized strong cosmic censorship on Reissner-Nordström-de Sitter black holes"
 author: "Michaël Perreault"
 description: "On explicit open parameter boxes, a certified mode-free strip beyond the one-half threshold for all coupled gravitational and electromagnetic modes with l at least 2, and certified slow modes on the other side of the threshold."
-date: "2026-12-25"
+date: "2026-12-26"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -27,7 +27,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Strong cosmic censorship, quasinormal modes, Reissner-Nordström-de Sitter, gravito-electromagnetic perturbations, Darboux transformation, Cauchy horizon, computer-assisted proof, interval arithmetic.
 
-*Version 1.0, 2026-12-25. License CC BY 4.0.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25643737](https://doi.org/10.5281/zenodo.25643737). License CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -375,7 +375,7 @@ The proof is not formalised in a proof assistant. Mathlib at present has neither
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/rnds-grav-em-scc; the archived DOI is added in version 1.0.1. All programs, the expected logs and a file `SHA256SUMS` are in the folder `code/` of the paper; the records of the audit of decimals, the controls and the scan are in `results/`. The strip takes about one minute with two threads (`replay_strip.sh O2 2`), the slow modes also about one minute (`replay_mode.sh O2 2`). SHA-256 of the two certificate programs:
+The code and data are archived at https://github.com/mik-tf/rnds-grav-em-scc (DOI: 10.5281/zenodo.25643737). All programs, the expected logs and a file `SHA256SUMS` are in the folder `code/` of the paper; the records of the audit of decimals, the controls and the scan are in `results/`. The strip takes about one minute with two threads (`replay_strip.sh O2 2`), the slow modes also about one minute (`replay_mode.sh O2 2`). SHA-256 of the two certificate programs:
 
 ```text
 code/cert_gravem_strip.c:

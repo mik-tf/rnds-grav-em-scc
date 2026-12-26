@@ -2,7 +2,7 @@
 title: "When gravity and light ring together: charged black holes and the limits of prediction"
 description: "An introduction, almost without equations, to a computer-assisted theorem on coupled gravitational and electromagnetic waves around charged black holes in an expanding universe."
 author: "Michaël Perreault"
-date: "2026-12-25"
+date: "2026-12-26"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -23,7 +23,7 @@ header-includes:
 
 **Keywords.** black holes; strong cosmic censorship; gravitational waves; quasinormal modes; computer-assisted proof; introductory text.
 
-*Version 1.0, 2026-12-25. License CC BY 4.0.*
+*Version 1.0.1, 2026-12-26. DOI: [10.5281/zenodo.25643737](https://doi.org/10.5281/zenodo.25643737). License CC BY 4.0.*
 
 # Where prediction stops {#sec.stop .unnumbered}
 
